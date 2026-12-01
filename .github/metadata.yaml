@@ -1,0 +1,8 @@
+description: "Lexical token types pairing byte-range spans with Swift-grammar kind and keyword classification for Swift."
+topics:
+  - primitives
+  - token
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: molecules
