@@ -11,20 +11,7 @@ let package = Package(
         .watchOS(.v27),
         .visionOS(.v27),
     ],
-    products: [
-        .library(
-            name: "Token",
-            targets: ["Token"]
-        ),
-        .library(
-            name: "Token Standard Library Integration",
-            targets: ["Token Standard Library Integration"]
-        ),
-        .library(
-            name: "Token Apple Foundation Integration",
-            targets: ["Token Apple Foundation Integration"]
-        ),
-    ],
+    products: [.library(name: "Token", targets: ["Token"])],
     dependencies: [
         .package(
             url: "https://github.com/rule-codes/text",
@@ -36,17 +23,6 @@ let package = Package(
             name: "Token",
             dependencies: [
                 .product(name: "Text", package: "text")
-            ]
-        ),
-        .target(
-            name: "Token Standard Library Integration",
-            dependencies: [.target(name: "Token")]
-        ),
-        .target(
-            name: "Token Apple Foundation Integration",
-            dependencies: [
-                .target(name: "Token"),
-                .target(name: "Token Standard Library Integration"),
             ]
         ),
         .testTarget(
