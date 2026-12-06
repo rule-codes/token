@@ -22,7 +22,7 @@ extension `Token.Keyword Tests`.Test.Unit {
 
     @Test
     func `round-trip via rawValue preserves identity`() {
-        (UInt8(0)..<UInt8(64)).forEach { rawValue in
+        for rawValue in (UInt8(0)..<UInt8(64)) {
             if let keyword = Token.Keyword(rawValue: rawValue) {
 
                 #expect(keyword.rawValue == rawValue)
