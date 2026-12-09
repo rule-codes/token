@@ -1,6 +1,6 @@
 # token
 
-Use this package when you need a value for one lexed Swift token: what kind it is and the source range it covers. You can store, compare, hash and classify it without depending on a lexer. Start from `Token`, `Token.Kind` and `Token.Keyword`. To turn source text into tokens, use the sibling swift-lexer package, which produces these values.
+Use this package when you need a value for one lexed Swift token: what kind it is and the source range it covers. You can store, compare, hash and classify it without depending on a lexer. Start from `Token`, `Token.Kind` and `Token.Keyword`. To turn source text into tokens, use the sibling lexer package, which produces these values.
 
 ## Laws
 
