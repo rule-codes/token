@@ -106,6 +106,53 @@ extension `Token.Keyword Tests`.Test.Unit {
     }
 
     @Test
+    func `text for statement keywords`() {
+        #expect(Token.Keyword.if.text == "if")
+        #expect(Token.Keyword.else.text == "else")
+        #expect(Token.Keyword.guard.text == "guard")
+        #expect(Token.Keyword.switch.text == "switch")
+        #expect(Token.Keyword.default.text == "default")
+        #expect(Token.Keyword.for.text == "for")
+        #expect(Token.Keyword.in.text == "in")
+        #expect(Token.Keyword.while.text == "while")
+        #expect(Token.Keyword.return.text == "return")
+        #expect(Token.Keyword.break.text == "break")
+        #expect(Token.Keyword.continue.text == "continue")
+        #expect(Token.Keyword.fallthrough.text == "fallthrough")
+        #expect(Token.Keyword.defer.text == "defer")
+    }
+
+    @Test
+    func `text for error handling keywords`() {
+        #expect(Token.Keyword.throw.text == "throw")
+        #expect(Token.Keyword.throws.text == "throws")
+        #expect(Token.Keyword.try.text == "try")
+        #expect(Token.Keyword.do.text == "do")
+        #expect(Token.Keyword.catch.text == "catch")
+    }
+
+    @Test
+    func `text for access control keywords`() {
+        #expect(Token.Keyword.public.text == "public")
+        #expect(Token.Keyword.internal.text == "internal")
+        #expect(Token.Keyword.private.text == "private")
+        #expect(Token.Keyword.fileprivate.text == "fileprivate")
+        #expect(Token.Keyword.package.text == "package")
+    }
+
+    @Test
+    func `text for operator and clause keywords`() {
+        #expect(Token.Keyword.as.text == "as")
+        #expect(Token.Keyword.is.text == "is")
+        #expect(Token.Keyword.where.text == "where")
+        #expect(Token.Keyword.each.text == "each")
+        #expect(Token.Keyword.repeat.text == "repeat")
+        #expect(Token.Keyword.yield.text == "yield")
+        #expect(Token.Keyword.discard.text == "discard")
+        #expect(Token.Keyword.indirect.text == "indirect")
+    }
+
+    @Test
     func `isDeclaration identifies declaration keywords`() {
         #expect(Token.Keyword.struct.isDeclaration)
         #expect(Token.Keyword.enum.isDeclaration)
